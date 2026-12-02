@@ -10,6 +10,7 @@ type CloseError struct {
 }
 
 func (e *CloseError) Error() string {
+	// comments comments comments
 	return fmt.Sprintf("Error in close: %s", e.Reason)
 }
 
